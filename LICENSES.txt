@@ -1,0 +1,25 @@
+# CREDITS & LICENSES
+
+## Images
+The images included in `public/assets/` are **AI-Generated custom assets** created specifically for this template.
+- **License**: You have full rights to use these images for personal and commercial projects as part of this template.
+- **Attribution**: No attribution required.
+
+## Fonts
+This template uses fonts from **Google Fonts** (Open Source License).
+- **Cormorant Garamond**: SIL Open Font License 1.1
+- **JetBrains Mono**: SIL Open Font License 1.1
+
+## Icons
+- **Lucide React**: ISC License (Open Source) - https://lucide.dev
+
+## Libraries
+- **Next.js**: MIT License
+- **React**: MIT License
+- **Framer Motion**: MIT License
+- **Tailwind CSS**: MIT License
+- **Lenis**: MIT License (Smooth Scroll)
+
+---
+NOIR Template developed by [Your Name/Agency].
+Redistribution of this template code as a standalone product is prohibited.
